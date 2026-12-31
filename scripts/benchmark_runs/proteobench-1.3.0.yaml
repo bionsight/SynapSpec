@@ -21,18 +21,16 @@ run:
 recorded_config:
 - - Source commit
   - 740c007e
-- - Build
-  - Pre-release, before final fragment score normalization
 - - Sample layout
   - 2 conditions × 3 replicates
 - - Report format
   - Parquet
 ledger:
   group_id: lfqbench-202502-archived
-  label: SynapSpec v1.3.0 pre-release · ProteoBench 2 Th mix (HYE)
+  label: SynapSpec v1.3.0 · ProteoBench 2 Th mix (HYE)
   diann_precursors: null
   spectronaut_precursors: null
-  release_version: v1.3.0 pre-release
+  release_version: v1.3.0
 files:
 - name: LFQ_Astral_DIA_15min_50ng_Condition_A_REP1
   condition: A

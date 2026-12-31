@@ -653,7 +653,7 @@
       {
         "id": "proteobench-1.3.0",
         "date": "2026-12-31",
-        "label": "SynapSpec v1.3.0 pre-release · ProteoBench 2 Th mix (HYE)",
+        "label": "SynapSpec v1.3.0 · ProteoBench 2 Th mix (HYE)",
         "sourceSlug": "proteobench-1.3.0",
         "comparisonSlug": null,
         "counts": [
@@ -669,7 +669,7 @@
         "runtime": 0.0,
         "resource": "—",
         "commit": "740c007e",
-        "release_version": "v1.3.0 pre-release"
+        "release_version": "v1.3.0"
       },
       {
         "id": "proteobench-1.2.0",
