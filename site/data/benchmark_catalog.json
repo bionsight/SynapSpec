@@ -4008,6 +4008,464 @@
           }
         }
       }
+    },
+    "proteobench-1.3.0": {
+      "run_slug": "proteobench-1.3.0",
+      "title": "ProteoBench 2 Th",
+      "instrument": "Astral",
+      "commit": "740c007e",
+      "config_file": null,
+      "fasta": null,
+      "time_range_display": null,
+      "checked_display": "1 January 2027",
+      "recorded_run": {
+        "slug": "proteobench-1.3.0",
+        "date": "2026-12-31",
+        "instance": "—",
+        "runtime_hours": 0.0,
+        "runtime_display": "0 h 0 min",
+        "total_precursors": 141063,
+        "total_precursors_display": "141,063",
+        "total_proteins": 11496,
+        "total_proteins_display": "11,496",
+        "files_in_experiment": 6,
+        "files": [
+          {
+            "name": "LFQ_Astral_DIA_15min_50ng_Condition_A_REP1",
+            "condition": "A",
+            "replicate": 1,
+            "precursors": 128711,
+            "proteins": 11332,
+            "precursors_display": "128,711",
+            "proteins_display": "11,332"
+          },
+          {
+            "name": "LFQ_Astral_DIA_15min_50ng_Condition_A_REP2",
+            "condition": "A",
+            "replicate": 2,
+            "precursors": 131424,
+            "proteins": 11377,
+            "precursors_display": "131,424",
+            "proteins_display": "11,377"
+          },
+          {
+            "name": "LFQ_Astral_DIA_15min_50ng_Condition_A_REP3",
+            "condition": "A",
+            "replicate": 3,
+            "precursors": 131439,
+            "proteins": 11395,
+            "precursors_display": "131,439",
+            "proteins_display": "11,395"
+          },
+          {
+            "name": "LFQ_Astral_DIA_15min_50ng_Condition_B_REP1",
+            "condition": "B",
+            "replicate": 1,
+            "precursors": 132353,
+            "proteins": 11407,
+            "precursors_display": "132,353",
+            "proteins_display": "11,407"
+          },
+          {
+            "name": "LFQ_Astral_DIA_15min_50ng_Condition_B_REP2",
+            "condition": "B",
+            "replicate": 2,
+            "precursors": 132526,
+            "proteins": 11402,
+            "precursors_display": "132,526",
+            "proteins_display": "11,402"
+          },
+          {
+            "name": "LFQ_Astral_DIA_15min_50ng_Condition_B_REP3",
+            "condition": "B",
+            "replicate": 3,
+            "precursors": 132271,
+            "proteins": 11395,
+            "precursors_display": "132,271",
+            "proteins_display": "11,395"
+          }
+        ]
+      },
+      "ratio_measurements": [
+        {
+          "species": "Human",
+          "count": 97587,
+          "count_display": "97,587",
+          "target": 0.0,
+          "median": -0.0259281963,
+          "lower": -0.2250081241,
+          "upper": 0.1263938714,
+          "measured_ratio_display": "0.982×",
+          "deviation_percent": -1.8,
+          "axis": {
+            "actual": {
+              "target": 306.5,
+              "median": 303.57,
+              "lower": 281.074,
+              "upper": 320.783
+            },
+            "relative": {
+              "target": 250.0,
+              "median": 238.28,
+              "lower": 148.296,
+              "upper": 307.13
+            }
+          }
+        },
+        {
+          "species": "E. coli",
+          "count": 7524,
+          "count_display": "7,524",
+          "target": -2.0,
+          "median": -1.817529396,
+          "lower": -2.062630015,
+          "upper": -1.4817094014,
+          "measured_ratio_display": "0.284×",
+          "deviation_percent": 13.5,
+          "axis": {
+            "actual": {
+              "target": 80.5,
+              "median": 101.119,
+              "lower": 73.423,
+              "upper": 139.067
+            },
+            "relative": {
+              "target": 250.0,
+              "median": 332.477,
+              "lower": 221.691,
+              "upper": 484.267
+            }
+          }
+        },
+        {
+          "species": "Yeast",
+          "count": 31389,
+          "count_display": "31,389",
+          "target": 1.0,
+          "median": 0.928932225,
+          "lower": 0.6902675534,
+          "upper": 1.1090137142,
+          "measured_ratio_display": "1.904×",
+          "deviation_percent": -4.8,
+          "axis": {
+            "actual": {
+              "target": 419.5,
+              "median": 411.469,
+              "lower": 384.5,
+              "upper": 431.819
+            },
+            "relative": {
+              "target": 250.0,
+              "median": 217.877,
+              "lower": 110.001,
+              "upper": 299.274
+            }
+          }
+        }
+      ],
+      "recorded_config": [
+        [
+          "Source commit",
+          "740c007e"
+        ],
+        [
+          "Build",
+          "Pre-release, before final fragment score normalization"
+        ],
+        [
+          "Sample layout",
+          "2 conditions × 3 replicates"
+        ],
+        [
+          "Report format",
+          "Parquet"
+        ]
+      ],
+      "source_url": "https://proteobench.cubimed.rub.de/Quant_LFQ_DIA_ion_Astral",
+      "diagnostics": {
+        "data_completeness": {
+          "n_files": 6,
+          "bars": [
+            {
+              "n": 1,
+              "count": 1039,
+              "count_display": "1,039"
+            },
+            {
+              "n": 2,
+              "count": 1656,
+              "count_display": "1,656"
+            },
+            {
+              "n": 3,
+              "count": 3874,
+              "count_display": "3,874"
+            },
+            {
+              "n": 4,
+              "count": 7807,
+              "count_display": "7,807"
+            },
+            {
+              "n": 5,
+              "count": 18599,
+              "count_display": "18,599"
+            },
+            {
+              "n": 6,
+              "count": 108088,
+              "count_display": "108,088"
+            }
+          ]
+        },
+        "cv_distribution": {
+          "precursor": {
+            "count": 269059,
+            "median": 0.20213,
+            "median_display": "20.2%",
+            "p5": 0.02935,
+            "p25": 0.09368,
+            "p75": 0.39459,
+            "p95": 0.77285
+          },
+          "protein": {
+            "count": 19092,
+            "median": 0.08624,
+            "median_display": "8.6%",
+            "p5": 0.01365,
+            "p25": 0.04009,
+            "p75": 0.18786,
+            "p95": 0.90431
+          }
+        }
+      }
+    },
+    "pxd028735-1.3.0": {
+      "run_slug": "pxd028735-1.3.0",
+      "title": "PXD028735",
+      "instrument": "OE480",
+      "commit": "f99b7f75",
+      "config_file": null,
+      "fasta": null,
+      "time_range_display": null,
+      "checked_display": "1 January 2027",
+      "recorded_run": {
+        "slug": "pxd028735-1.3.0",
+        "date": "2026-12-31",
+        "instance": "—",
+        "runtime_hours": 0.0,
+        "runtime_display": "0 h 0 min",
+        "total_precursors": 101893,
+        "total_precursors_display": "101,893",
+        "total_proteins": 9030,
+        "total_proteins_display": "9,030",
+        "files_in_experiment": 6,
+        "files": [
+          {
+            "name": "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_01",
+            "condition": "A",
+            "replicate": 1,
+            "precursors": 92353,
+            "proteins": 8912,
+            "precursors_display": "92,353",
+            "proteins_display": "8,912"
+          },
+          {
+            "name": "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_02",
+            "condition": "A",
+            "replicate": 2,
+            "precursors": 93606,
+            "proteins": 8916,
+            "precursors_display": "93,606",
+            "proteins_display": "8,916"
+          },
+          {
+            "name": "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_03",
+            "condition": "A",
+            "replicate": 3,
+            "precursors": 89680,
+            "proteins": 8875,
+            "precursors_display": "89,680",
+            "proteins_display": "8,875"
+          },
+          {
+            "name": "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_01",
+            "condition": "B",
+            "replicate": 1,
+            "precursors": 85396,
+            "proteins": 8881,
+            "precursors_display": "85,396",
+            "proteins_display": "8,881"
+          },
+          {
+            "name": "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_02",
+            "condition": "B",
+            "replicate": 2,
+            "precursors": 87399,
+            "proteins": 8904,
+            "precursors_display": "87,399",
+            "proteins_display": "8,904"
+          },
+          {
+            "name": "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_03",
+            "condition": "B",
+            "replicate": 3,
+            "precursors": 84679,
+            "proteins": 8824,
+            "precursors_display": "84,679",
+            "proteins_display": "8,824"
+          }
+        ]
+      },
+      "ratio_measurements": [
+        {
+          "species": "Human",
+          "count": 66576,
+          "count_display": "66,576",
+          "target": 0.0,
+          "median": -0.0407820783,
+          "lower": -0.3118288508,
+          "upper": 0.1238561198,
+          "measured_ratio_display": "0.972×",
+          "deviation_percent": -2.8,
+          "axis": {
+            "actual": {
+              "target": 306.5,
+              "median": 301.892,
+              "lower": 271.263,
+              "upper": 320.496
+            },
+            "relative": {
+              "target": 250.0,
+              "median": 231.567,
+              "lower": 109.053,
+              "upper": 305.983
+            }
+          }
+        },
+        {
+          "species": "E. coli",
+          "count": 3554,
+          "count_display": "3,554",
+          "target": -2.0,
+          "median": -1.9963689304,
+          "lower": -2.3834378335,
+          "upper": -1.3661533309,
+          "measured_ratio_display": "0.251×",
+          "deviation_percent": 0.3,
+          "axis": {
+            "actual": {
+              "target": 80.5,
+              "median": 80.91,
+              "lower": 37.172,
+              "upper": 152.125
+            },
+            "relative": {
+              "target": 250.0,
+              "median": 251.641,
+              "lower": 76.686,
+              "upper": 536.499
+            }
+          }
+        },
+        {
+          "species": "Yeast",
+          "count": 18218,
+          "count_display": "18,218",
+          "target": 1.0,
+          "median": 1.1128049948,
+          "lower": 0.8617037841,
+          "upper": 1.3463330252,
+          "measured_ratio_display": "2.163×",
+          "deviation_percent": 8.1,
+          "axis": {
+            "actual": {
+              "target": 419.5,
+              "median": 432.247,
+              "lower": 403.873,
+              "upper": 458.636
+            },
+            "relative": {
+              "target": 250.0,
+              "median": 300.988,
+              "lower": 187.49,
+              "upper": 406.543
+            }
+          }
+        }
+      ],
+      "recorded_config": [
+        [
+          "Source commit",
+          "f99b7f75"
+        ],
+        [
+          "Sample layout",
+          "2 conditions × 3 replicates"
+        ],
+        [
+          "Report format",
+          "Parquet"
+        ]
+      ],
+      "source_url": "https://www.ebi.ac.uk/pride/archive/projects/PXD028735",
+      "diagnostics": {
+        "data_completeness": {
+          "n_files": 6,
+          "bars": [
+            {
+              "n": 1,
+              "count": 1056,
+              "count_display": "1,056"
+            },
+            {
+              "n": 2,
+              "count": 2274,
+              "count_display": "2,274"
+            },
+            {
+              "n": 3,
+              "count": 9341,
+              "count_display": "9,341"
+            },
+            {
+              "n": 4,
+              "count": 11092,
+              "count_display": "11,092"
+            },
+            {
+              "n": 5,
+              "count": 13662,
+              "count_display": "13,662"
+            },
+            {
+              "n": 6,
+              "count": 64468,
+              "count_display": "64,468"
+            }
+          ]
+        },
+        "cv_distribution": {
+          "precursor": {
+            "count": 174882,
+            "median": 0.21892,
+            "median_display": "21.9%",
+            "p5": 0.04948,
+            "p25": 0.12457,
+            "p75": 0.40115,
+            "p95": 0.8229
+          },
+          "protein": {
+            "count": 13438,
+            "median": 0.09716,
+            "median_display": "9.7%",
+            "p5": 0.0212,
+            "p25": 0.05434,
+            "p75": 0.18064,
+            "p95": 0.95678
+          }
+        }
+      }
     }
   },
   "dataset_catalog": [
@@ -4079,6 +4537,26 @@
       "has_run": true,
       "run_slug": "proteobench-1.2.0",
       "commit": "274e9424",
+      "key_config": null
+    },
+    {
+      "slug": "proteobench-1.3.0",
+      "name": "ProteoBench 2 Th",
+      "instrument": "Astral",
+      "preset": "proteobench_2th_astral",
+      "has_run": true,
+      "run_slug": "proteobench-1.3.0",
+      "commit": "740c007e",
+      "key_config": null
+    },
+    {
+      "slug": "pxd028735-1.3.0",
+      "name": "PXD028735",
+      "instrument": "OE480",
+      "preset": "bion_lfq_oe480",
+      "has_run": true,
+      "run_slug": "pxd028735-1.3.0",
+      "commit": "f99b7f75",
       "key_config": null
     }
   ],

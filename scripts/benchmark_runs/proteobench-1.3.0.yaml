@@ -1,0 +1,85 @@
+kind: recorded
+dataset:
+  slug: proteobench-1.3.0
+  name: ProteoBench 2 Th
+  instrument: Astral
+  preset: proteobench_2th_astral
+  key_config: null
+run:
+  slug: proteobench-1.3.0
+  commit: 740c007e
+  date: '2026-12-31'
+  instance: —
+  runtime_hours: 0.0
+  config_file: null
+  fasta: null
+  time_range_display: null
+  checked_display: 1 January 2027
+  source_url: https://proteobench.cubimed.rub.de/Quant_LFQ_DIA_ion_Astral
+  total_precursors: 141063
+  total_proteins: 11496
+recorded_config:
+- - Source commit
+  - 740c007e
+- - Build
+  - Pre-release, before final fragment score normalization
+- - Sample layout
+  - 2 conditions × 3 replicates
+- - Report format
+  - Parquet
+ledger:
+  group_id: lfqbench-202502-archived
+  label: SynapSpec v1.3.0 pre-release · ProteoBench 2 Th mix (HYE)
+  diann_precursors: null
+  spectronaut_precursors: null
+  release_version: v1.3.0 pre-release
+files:
+- name: LFQ_Astral_DIA_15min_50ng_Condition_A_REP1
+  condition: A
+  replicate: 1
+  precursors: 128711
+  proteins: 11332
+- name: LFQ_Astral_DIA_15min_50ng_Condition_A_REP2
+  condition: A
+  replicate: 2
+  precursors: 131424
+  proteins: 11377
+- name: LFQ_Astral_DIA_15min_50ng_Condition_A_REP3
+  condition: A
+  replicate: 3
+  precursors: 131439
+  proteins: 11395
+- name: LFQ_Astral_DIA_15min_50ng_Condition_B_REP1
+  condition: B
+  replicate: 1
+  precursors: 132353
+  proteins: 11407
+- name: LFQ_Astral_DIA_15min_50ng_Condition_B_REP2
+  condition: B
+  replicate: 2
+  precursors: 132526
+  proteins: 11402
+- name: LFQ_Astral_DIA_15min_50ng_Condition_B_REP3
+  condition: B
+  replicate: 3
+  precursors: 132271
+  proteins: 11395
+ratio_measurements:
+- species: Human
+  target: 0.0
+  count: 97587
+  median: -0.0259281963
+  lower: -0.2250081241
+  upper: 0.1263938714
+- species: E. coli
+  target: -2.0
+  count: 7524
+  median: -1.817529396
+  lower: -2.062630015
+  upper: -1.4817094014
+- species: Yeast
+  target: 1.0
+  count: 31389
+  median: 0.928932225
+  lower: 0.6902675534
+  upper: 1.1090137142
